@@ -1,4 +1,4 @@
-# Actividad 6 - Ejecución de Notebook
+# Ejecución de Notebook
 
 ## Descubriendo la Estructura Semántica del Lenguaje
 
